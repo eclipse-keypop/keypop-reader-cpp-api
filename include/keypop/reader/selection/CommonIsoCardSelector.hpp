@@ -13,6 +13,7 @@
 
 #pragma once
 
+#include <cstdint>
 #include <string>
 #include <vector>
 
@@ -57,7 +58,7 @@ public:
      * range.
      * @since 2.0.0
      */
-    virtual T& filterByDfName(const std::vector<uint8_t>& aid) = 0;
+    virtual T& filterByDfName(const std::vector<std::uint8_t>& aid) = 0;
 
     /**
      * Selects a card application DF by its name.
